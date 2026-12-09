@@ -24,7 +24,7 @@
 
   <p>
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-    I learn by building, breaking things, and figuring out how everything fits together.
+    I learn by building, and figuring out how everything fits together.
   </p>
 
   <p>
