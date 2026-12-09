@@ -1,11 +1,22 @@
-![Header](sudoxwill_working.gif)  
 
-Hey, I'm Wilfried 👋
-Software Engineer in the making.
+<table>
+  <tr>
+    <td width="40%" align="center" valign="middle">
+      <img src="sudoxwill_working.gif" width="100%" alt="Wilfried working">
+    </td>
+    <td width="60%" valign="middle">
 
-Curious about how things work, obsessed with building things that make sense.
+      <h2>Hey, I'm Wilfried 👋</h2>
+      <h3>Software Engineer in the making.</h3>
 
-I learn by building, breaking things, and figuring out how everything fits together.
-- Currently in my training arc.
-- Exploring software engineering, one project at a time.
-- Still figuring out the lore.
+      Curious about how things work, obsessed with building things that make sense.
+
+      I learn by building, breaking things, and figuring out how everything fits together.
+
+      - Currently in my training arc.
+      - Exploring software engineering, one project at a time.
+      - Still figuring out the lore.
+
+    </td>
+  </tr>
+</table>
