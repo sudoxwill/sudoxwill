@@ -1,4 +1,4 @@
-![Header](banner.jpeg)  
+![Header](sudoxwill_working.gif)  
 
 Hey, I'm Wilfried 👋
 Software Engineer in the making.
