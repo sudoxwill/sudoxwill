@@ -19,7 +19,7 @@
 
   <p>
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-    Curious about how things work, obsessed with building things that make sense.
+    Curious about how things work and building things that make sense.
   </p>
 
   <p>
