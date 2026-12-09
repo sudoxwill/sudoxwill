@@ -1,7 +1,11 @@
-![Header](header_flutter.png)  
+![Header](banner.jpeg)  
 
-- 🧠 Self-taught developer passionate about clean code & impactful apps
-- 🔍 I love reverse-engineering problems and turning chaos into structure
-- 🌍 Based in Cameroon, coding globally
-- 💬 Languages: French 🇫🇷 | English 🇬🇧 | Spanish 🇪🇸
+Hey, I'm Wilfried 👋
+Software Engineer in the making.
 
+Curious about how things work, obsessed with building things that make sense.
+
+I learn by building, breaking things, and figuring out how everything fits together.
+- Currently in my training arc.
+- Exploring software engineering, one project at a time.
+- Still figuring out the lore.
